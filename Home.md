@@ -16,6 +16,7 @@ Objectives:
 Responsibility Assignment Matrices (RAM) :
 ![RAM](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/RAM.png)
 
+
 Roles and responsibility<br />
 Khaw Teng Xian
 Roles | Responsibility
@@ -39,3 +40,9 @@ Financial Analyst | Tracking budget and cost of the project
 ![softwareDevEstimate](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/SoftwareDevelopmentEstimate.jpg)
 ![costEstimate](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/CostEstimate.jpg)
 
+## C. IMPLEMENTING THE PROJECT PLAN
+Deliverables:
+- A model that can generate logo
+- A system that can use the model to generate logo
+
+## Tasks and Estimated Costs
