@@ -58,4 +58,12 @@ Deployment| 16/12/2021| -
 
 ## D. EXECUTING THE PROJECT
 **Project Design and coding**
+Flowchart: 
+![flowchart](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/flowchart.jpg)
+
+Python Code:
+To be update
+
+Project Result:
+![result](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/result.jpg)
 
