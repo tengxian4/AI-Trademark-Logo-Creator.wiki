@@ -16,7 +16,7 @@ Objectives:
 Responsibility Assignment Matrices (RAM) :
 ![RAM](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/RAM.png)
 
-Roles and responsibility
+Roles and responsibility<br />
 Khaw Teng Xian
 Roles | Responsibility
 ---|---
@@ -34,4 +34,8 @@ Roles | Responsibility
 ---|---
 Procurement Manager | Prepare all the documents related with purchasing
 Financial Analyst | Tracking budget and cost of the project
+
+![NPV](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/NPV.png)
+![softwareDevEstimate](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/SoftwareDevelopmentEstimate.jpg)
+![costEstimate](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/CostEstimate.jpg)
 
