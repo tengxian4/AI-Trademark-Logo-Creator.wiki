@@ -13,4 +13,19 @@ Objectives:
 2. To train a model that can generate a new logo from existing image
 
 ## B. PLANNING THE PROJECT
+Responsibility Assignment Matrices (RAM) :
+![RAM](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/RAM.png)
+
+Roles and responsibility
+Khaw Teng Xian
+Project Manager |  Guides and plan all the activities
+Implementation Manager | Responsible with all the implementation of the product
+
+Lim Wen Ni
+Quality Manager | Ensure the quality of the process and product of the project
+Stakeholder Coordinator | Communicate with stakeholder to ensure the implementation is the expectation of the stakeholders
+
+Reca Seng binti Mohd Fadzil Seng
+Procurement Manager | Prepare all the documents related with purchasing
+Financial Analyst | Tracking budget and cost of the project
 
