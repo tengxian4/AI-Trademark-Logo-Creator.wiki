@@ -18,14 +18,20 @@ Responsibility Assignment Matrices (RAM) :
 
 Roles and responsibility
 Khaw Teng Xian
+Roles | Responsibility
+---|---
 Project Manager |  Guides and plan all the activities
 Implementation Manager | Responsible with all the implementation of the product
 
 Lim Wen Ni
+Roles | Responsibility
+---|---
 Quality Manager | Ensure the quality of the process and product of the project
 Stakeholder Coordinator | Communicate with stakeholder to ensure the implementation is the expectation of the stakeholders
 
 Reca Seng binti Mohd Fadzil Seng
+Roles | Responsibility
+---|---
 Procurement Manager | Prepare all the documents related with purchasing
 Financial Analyst | Tracking budget and cost of the project
 
