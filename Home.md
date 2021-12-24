@@ -36,9 +36,6 @@ Roles | Responsibility
 Procurement Manager | Prepare all the documents related with purchasing
 Financial Analyst | Tracking budget and cost of the project
 
-![NPV](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/NPV.png)
-![softwareDevEstimate](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/SoftwareDevelopmentEstimate.jpg)
-![costEstimate](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/CostEstimate.jpg)
 
 ## C. IMPLEMENTING THE PROJECT PLAN
 Deliverables:
@@ -46,3 +43,19 @@ Deliverables:
 - A system that can use the model to generate logo
 
 ## Tasks and Estimated Costs
+![NPV](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/NPV.png)
+![softwareDevEstimate](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/SoftwareDevelopmentEstimate.jpg)
+![costEstimate](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/CostEstimate.jpg)
+
+## Milestone Chart
+Milestone| Scheduled Completion| Actual Completion
+---|---|---
+Project Approval| 7/10/2021| 7/10/2021
+Requirement Analysis and Scope review| 21/10/2021| 21/10/2021
+Cost Estimating and Budgeting| 22/10/2021| 22/10/2021
+Implementation| 3/12/2021| -
+Deployment| 16/12/2021| -
+
+## D. EXECUTING THE PROJECT
+**Project Design and coding**
+
