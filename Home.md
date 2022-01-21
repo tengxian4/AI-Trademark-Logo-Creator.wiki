@@ -52,8 +52,9 @@ Modules/Components|	Budget	|Schedule|	Responsibility
 
 ## C. IMPLEMENTING THE PROJECT PLAN
 Deliverables:
-- A model that can generate logo
-- A system that can use the model to generate logo
+- WBS Structure
+- Gantt Chart
+- 
 
 ## Tasks and Estimated Costs
 ![NPV](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/NPV.png)
