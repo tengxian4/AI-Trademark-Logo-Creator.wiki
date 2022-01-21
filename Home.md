@@ -14,6 +14,12 @@ Objectives:
 3. To develop a system that can improve the creativity in creating a logo 
 
 ## B. PLANNING THE PROJECT
+Control Element | What is likely to go wrong? | How and when will I know? | What will I do about it?
+---|---|---|---
+Quality|The result is very subjective. As the classification of data is done manually. Not all people can agree with the result.| The system generates an unexpected logo during testing.| Do survey about the style and update the dataset. 
+
+	
+
 Responsibility Assignment Matrices (RAM) :
 ![RAM](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/RAM.png)
 
