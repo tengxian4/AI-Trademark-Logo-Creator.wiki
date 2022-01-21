@@ -23,7 +23,7 @@ Time|Not enough time to implement a more mature system. This is because of time 
 
 	
 
-Responsibility Assignment Matrices (RAM) :
+Responsibility Assignment Matrices (RAM) : </br>
 ![RAM](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/RAM.png)
 
 **# WenNi a, add more details about the Roles and responsibility**
@@ -46,6 +46,9 @@ Roles | Responsibility
 Procurement Manager | Prepare all the documents related with purchasing
 Financial Analyst | Tracking budget and cost of the project
 
+## Project Planning Summary:
+Modules/Components|	Budget	|Schedule|	Responsibility
+**WenNi, this one if want to do then need to refer Software Cost Estimate, if don't want can leave it gua **
 
 ## C. IMPLEMENTING THE PROJECT PLAN
 Deliverables:
@@ -63,8 +66,8 @@ Milestone| Scheduled Completion| Actual Completion
 Project Approval| 7/10/2021| 7/10/2021
 Requirement Analysis and Scope review| 21/10/2021| 21/10/2021
 Cost Estimating and Budgeting| 22/10/2021| 22/10/2021
-Implementation| 3/12/2021| -
-Deployment| 16/12/2021| -
+Implementation| 3/12/2021| 7/1/2022 
+Deployment| 16/12/2021| 13/1/2022
 
 ## D. EXECUTING THE PROJECT
 **Project Design and coding**
