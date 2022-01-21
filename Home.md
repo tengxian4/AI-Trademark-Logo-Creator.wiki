@@ -4,13 +4,14 @@ Welcome to the AI-Trademark-Logo-Creator wiki!
 Customer: PROF. Ts. DR. GOH ONG SING, BigSoft International Sdn Bhd/ MyIPO<br />
 Project Name: AI Trademark Logo Creator<br />
 Team Members:<br />
-Khaw Teng Xian<br />
-Lim Wen Ni <br />
-Reca Seng binti Mohd Fadzil Seng<br />
+Khaw Teng Xian (B031910447)<br />
+Lim Wen Ni (B031910441)<br />
+Reca Seng binti Mohd Fadzil Seng (B031910187)<br />
 
 Objectives:
-1. Create a logo using AI to improve the creativity in creating a logo
-2. To train a model that can generate a new logo from existing image
+1. To develop a system that can generate a list word styles that contains the related characteristics 
+2. To generate a list of colors that can be used together as the colors will looks good together
+3. To develop a system that can improve the creativity in creating a logo 
 
 ## B. PLANNING THE PROJECT
 Responsibility Assignment Matrices (RAM) :
