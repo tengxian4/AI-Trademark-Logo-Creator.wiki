@@ -17,7 +17,7 @@ Objectives:
 Responsibility Assignment Matrices (RAM) :
 ![RAM](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/RAM.png)
 
-
+**# WenNi a, add more details about the Roles and responsibility**
 Roles and responsibility<br />
 Khaw Teng Xian
 Roles | Responsibility
