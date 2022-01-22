@@ -55,6 +55,7 @@ Deliverables:
 - WBS Structure
 - Gantt Chart
 - 
+* 2.0
 
 ## Tasks and Estimated Costs
 ![NPV](https://github.com/tengxian4/AI-Trademark-Logo-Creator/blob/main/images/NPV.png)
